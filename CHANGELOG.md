@@ -2,6 +2,7 @@
 
 Newest first. Times are ET.
 ## 2026-11-14
+- 14:39 ET: Listings refresh r24: +0 new, -4 sold/off-market, 5 price drops, 5 price changes; bigland/cavefalls/perm refreshed (r24-2026-11-14)
 - 03:00 ET: Add Houses (no-land homes) and Towns (townhomes/apartments/condos) layers data
 
 ## 2026-11-12
