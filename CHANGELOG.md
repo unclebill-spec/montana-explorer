@@ -1,6 +1,9 @@
 # Montana Explorer — change log
 
 Newest first. Times are ET.
+## 2026-11-27
+- 00:02 ET: Restore 1 big-land listing dropped when Zillow detail pages 403'd
+
 ## 2026-11-26
 - 23:15 ET: Listings refresh r26: +0 new, -18 sold/off-market, 10 price drops, 10 price changes; bigland/cavefalls/perm refreshed (r26-2026-11-26)
 
