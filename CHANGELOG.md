@@ -1,6 +1,10 @@
 # Montana Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-02
+- 06:17 ET: Listings refresh 2026-12-02: -2 sold, 1 price drop (confirmed at source on realtor.com)
+- 06:17 ET: Listings refresh 2026-12-02: -2 sold, 1 price drop (confirmed at source on realtor.com)
+
 ## 2026-11-29
 - 14:19 ET: Listings refresh r27: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r27-2026-11-28)
 
