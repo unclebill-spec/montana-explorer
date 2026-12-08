@@ -1,6 +1,9 @@
 # Montana Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-08
+- 13:38 ET: Weekly sweep 2026-12-08: +0 new, -1 sold/off-market, 0 price drops, 0 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept); bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r30-2026-12-08)
+
 ## 2026-12-07
 - 16:37 ET: Restore 3 Montana big-land listings (Kevin 280 ac, Ryegate 120 ac, Lambert 98 ac) dropped from the live map when Zillow detail pages 403'd during the weekly sweep r29; previous data kept (weekly sweep r29-2026-12-07)
 - 15:45 ET: Weekly sweep 2026-12-07: +0 new, -10 sold/off-market, 1 price drops, 1 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept); bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r29-2026-12-07)
