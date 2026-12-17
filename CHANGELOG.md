@@ -1,6 +1,10 @@
 # Montana Explorer — change log
 
 Newest first. Times are ET.
+
+## 2026-12-16
+- 19:52 ET: Webhook refresh 2026-12-16: 5 price drops; perm RN jobs kept
+
 ## 2026-12-15
 - 13:41 ET: Weekly sweep 2026-12-15: +0 new, -41 sold/off-market, 7 price drops, 7 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept); bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r31-2026-12-15)
 
