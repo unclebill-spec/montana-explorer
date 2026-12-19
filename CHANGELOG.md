@@ -2,6 +2,9 @@
 
 Newest first. Times are ET.
 
+## 2026-12-19
+- 17:07 ET: Webhook refresh 2026-12-19: removed sold 4538 Phillip St, Billings (315000); perm RN jobs kept
+
 ## 2026-12-18
 - 08:37 ET: Webhook refresh 2026-12-18: 1 price drop (1226 Cottonwood Blvd Unit 27, Billings, 309900 -> 299900); perm RN jobs kept
 
