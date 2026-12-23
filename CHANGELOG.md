@@ -2,6 +2,12 @@
 
 Newest first. Times are ET.
 
+## 2026-12-23
+- 08:37 ET: Webhook refresh 2026-12-23: removed sold 1111 2nd Ave N, Great Falls (250000); perm RN jobs kept (Logan Health returned 0, new total under 60%)
+
+## 2026-12-22
+- 13:31 ET: Weekly sweep 2026-12-22: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept); bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r32-2026-12-22)
+
 ## 2026-12-19
 - 17:07 ET: Webhook refresh 2026-12-19: removed sold 4538 Phillip St, Billings (315000); perm RN jobs kept
 
